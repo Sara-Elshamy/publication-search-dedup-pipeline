@@ -1,0 +1,43 @@
+{
+ "summary": {
+  "pubmed_records": 145,
+  "europepmc_records": 435,
+  "raw_total": 580,
+  "unique_publications": 447,
+  "duplicates_removed": 133,
+  "merge_reasons": {
+   "pmid": 128,
+   "doi": 1,
+   "exact_title": 4,
+   "fuzzy_title": 0
+  },
+  "fuzzy_title_merges": 0,
+  "only_in_pubmed": 17,
+  "only_in_europepmc": 302,
+  "in_both": 128,
+  "validation": {
+   "needs_review": 133,
+   "include": 137,
+   "exclude": 177
+  },
+  "exclude_reasons": {
+   "other robotic platform only (Monarch/Galaxy)": 9,
+   "no bronchoscopy/lung context": 168
+  },
+  "included_by_year": {
+   "2018": 1,
+   "2019": 1,
+   "2021": 2,
+   "2022": 8,
+   "2023": 16,
+   "2024": 19,
+   "2025": 31,
+   "2026": 59
+  }
+ },
+ "fuzzy_examples": [],
+ "queries": {
+  "pubmed": "((\"Ion\"[tiab] OR \"shape-sensing\"[tiab]) AND (robot*[tiab]) AND (bronchoscop*[tiab] OR \"lung nodule\"[tiab] OR \"pulmonary nodule\"[tiab])) AND 2018:2026[dp]",
+  "europepmc": "(TITLE_ABS:\"robotic bronchoscopy\" OR TITLE_ABS:\"shape-sensing robotic\" OR (TITLE_ABS:\"Ion\" AND TITLE_ABS:\"robotic\")) AND PUB_YEAR:[2018 TO 2026]"
+ }
+}
